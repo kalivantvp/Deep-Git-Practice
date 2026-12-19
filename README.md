@@ -18,5 +18,5 @@
 
 1. Открыть каталог `Deep_Game` в Unity 6 (`6000.3.10f1`).
 2. Открыть сцену `Deep_Game/Assets/Scenes/SampleScene.unity`.
-3. В окне **Hierarchy** найти объект фонового освещения `Global Light 2D` (`fileID: 619394800`).
+3. В окне **Hierarchy** найти объект фонового освещения `Ocean Ambient Light 2D` (`fileID: 619394800`).
 4. В окне **Inspector** проверить наличие компонента **Light 2D** (`fileID: 619394801`, тип `Global`, интенсивность `0.4`).
