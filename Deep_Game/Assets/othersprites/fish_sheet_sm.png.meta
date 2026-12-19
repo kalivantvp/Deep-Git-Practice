@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: 07d99791263350a4c8c5060039bc4656
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6620119926263569179
+    second: fish_sheet_sm_0
+  - first:
+      213: -71262270476320194
+    second: fish_sheet_sm_1
+  - first:
+      213: -4475501664862687360
+    second: fish_sheet_sm_2
+  - first:
+      213: 6024608248473392134
+    second: fish_sheet_sm_3
+  - first:
+      213: -3692503439477876056
+    second: fish_sheet_sm_4
+  - first:
+      213: 2648190250483365618
+    second: fish_sheet_sm_5
+  - first:
+      213: -3018783437560678710
+    second: fish_sheet_sm_6
+  - first:
+      213: -2558711149593918008
+    second: fish_sheet_sm_7
+  - first:
+      213: -3868716474465458183
+    second: fish_sheet_sm_8
+  - first:
+      213: -6905211516884969567
+    second: fish_sheet_sm_9
+  - first:
+      213: -8062560921886252543
+    second: fish_sheet_sm_10
+  - first:
+      213: -5894188047455235931
+    second: fish_sheet_sm_11
+  - first:
+      213: 3442899890646934048
+    second: fish_sheet_sm_12
+  - first:
+      213: 424949035301904211
+    second: fish_sheet_sm_13
+  - first:
+      213: 520294202042980222
+    second: fish_sheet_sm_14
+  - first:
+      213: -6657786380587961537
+    second: fish_sheet_sm_15
+  - first:
+      213: -9050128502062664712
+    second: fish_sheet_sm_16
+  - first:
+      213: 2578701613111910032
+    second: fish_sheet_sm_17
+  - first:
+      213: -5440693799993025344
+    second: fish_sheet_sm_18
+  - first:
+      213: -2263493746599393973
+    second: fish_sheet_sm_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fish_sheet_sm_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 144
+        width: 119
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bdc6f7ff36fdb50800000000000000
+      internalID: 6620119926263569179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_1
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 167
+        width: 121
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e674df16d1cdcdf4091a51fb264c4257
+      internalID: -71262270476320194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_2
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 172
+        width: 121
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0393693c822b558498188d1d4fbd434a
+      internalID: -4475501664862687360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_3
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 136
+        width: 104
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b92bba7889b9ad408f323b2c8e350bb
+      internalID: 6024608248473392134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_4
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 143
+        width: 121
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 952aaff7a794fdf42bb312bfe235d2aa
+      internalID: -3692503439477876056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_5
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 143
+        width: 123
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0be96cef5622a34ab163a763356d75a
+      internalID: 2648190250483365618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_6
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 143
+        width: 117
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09108ddbfcada7e4582b47d77e4b3388
+      internalID: -3018783437560678710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_7
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 139
+        width: 105
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f24ad77c9881a74082564c28d377391
+      internalID: -2558711149593918008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_8
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 137
+        width: 114
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4af9c537d40670f4296a812b6d17ef94
+      internalID: -3868716474465458183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_9
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 158
+        width: 111
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b8b23c4188ba4a49a92e0ccafeaf9a1
+      internalID: -6905211516884969567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_10
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 13
+        width: 107
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1def6a4e0b611a4391a143a6ce52d19
+      internalID: -8062560921886252543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_11
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 2
+        width: 120
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29a7423f2d9a0b94c988ae877ae071a9
+      internalID: -5894188047455235931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_12
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 6
+        width: 87
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb4b157d1eefd5a428e377158d85fc38
+      internalID: 3442899890646934048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_13
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 7
+        width: 116
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6546ac5846ec23140bee78a270c356b5
+      internalID: 424949035301904211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_14
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 29
+        width: 116
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32f645962b77cc046857fdd149c227af
+      internalID: 520294202042980222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_15
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 10
+        width: 109
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23ad7d5b0b2073146b98f724dce49540
+      internalID: -6657786380587961537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_16
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 1
+        width: 116
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f265229ac8b43247a2287c39ccde6ac
+      internalID: -9050128502062664712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_17
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 18
+        width: 112
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5cb690f44aeca24aa099ad4605d0687
+      internalID: 2578701613111910032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_18
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 15
+        width: 116
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44d0c3594c1773d43a4e1ae2a89d68c4
+      internalID: -5440693799993025344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fish_sheet_sm_19
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 30
+        width: 114
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 015bc44883c655a4ca38b5c2833572df
+      internalID: -2263493746599393973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c79ea553569b449428373358e861bc04
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      fish_sheet_sm_0: 6620119926263569179
+      fish_sheet_sm_1: -71262270476320194
+      fish_sheet_sm_10: -8062560921886252543
+      fish_sheet_sm_11: -5894188047455235931
+      fish_sheet_sm_12: 3442899890646934048
+      fish_sheet_sm_13: 424949035301904211
+      fish_sheet_sm_14: 520294202042980222
+      fish_sheet_sm_15: -6657786380587961537
+      fish_sheet_sm_16: -9050128502062664712
+      fish_sheet_sm_17: 2578701613111910032
+      fish_sheet_sm_18: -5440693799993025344
+      fish_sheet_sm_19: -2263493746599393973
+      fish_sheet_sm_2: -4475501664862687360
+      fish_sheet_sm_3: 6024608248473392134
+      fish_sheet_sm_4: -3692503439477876056
+      fish_sheet_sm_5: 2648190250483365618
+      fish_sheet_sm_6: -3018783437560678710
+      fish_sheet_sm_7: -2558711149593918008
+      fish_sheet_sm_8: -3868716474465458183
+      fish_sheet_sm_9: -6905211516884969567
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
